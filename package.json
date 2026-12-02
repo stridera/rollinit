@@ -43,10 +43,16 @@
     "deepmerge-ts": "^8.0.2",
     "eslint": {
       ".": "$eslint",
-      "minimatch": "^11.0.1"
+      "minimatch": "^11.0.7"
     },
     "@typescript-eslint/typescript-estree": {
-      "minimatch": "^11.0.1"
+      "minimatch": "^11.0.7"
+    },
+    "engine.io-client": {
+      "ws": "^8.23.1"
+    },
+    "@prisma/config": {
+      "effect": "^3.22.6"
     }
   }
 }
